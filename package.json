@@ -1,5 +1,5 @@
 {
-  "name": "outlook-calendar-mcp",
+  "name": "@iflow-mcp/outlook-calendar-mcp",
   "version": "1.0.2",
   "description": "MCP server for Outlook Calendar integration",
   "main": "src/index.js",
